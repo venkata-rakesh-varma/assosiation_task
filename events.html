@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicPulse Association | Events</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-badge">CP</span> CivicPulse</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Upcoming Events</h1>
+      <p>Filter by category and reserve your seat for upcoming sessions.</p>
+    </div>
+
+    <!-- Bug 1: Title-cased data-category values don't match lowercase categories in JS -->
+    <div class="filter-bar">
+      <button class="btn btn-outline active event-filter" data-category="All">All</button>
+      <button class="btn btn-outline event-filter" data-category="Workshop">Workshop</button>
+      <button class="btn btn-outline event-filter" data-category="Networking">Networking</button>
+      <button class="btn btn-outline event-filter" data-category="Conference">Conference</button>
+    </div>
+
+    <section class="grid-3" id="eventsGrid"></section>
+  </main>
+
+  <!-- Bug 2: #closeModal ID does not match JS selector #close-modal -->
+  <div class="modal-backdrop" id="rsvpModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+      <h3 id="modalEventTitle" style="margin-bottom: 1rem;">RSVP</h3>
+      <form id="rsvpForm">
+        <div class="form-group">
+          <label for="rsvpName">Full Name</label>
+          <input type="text" id="rsvpName" class="form-control" required />
+        </div>
+        <div class="form-group">
+          <label for="rsvpEmail">Email</label>
+          <input type="email" id="rsvpEmail" class="form-control" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Confirm RSVP</button>
+        <div id="rsvpStatus" class="alert"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    &copy; 2026 CivicPulse Association. All rights reserved.
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicPulse Association | Membership</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-badge">CP</span> CivicPulse</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="membership.html" class="active">Membership</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Membership Plans</h1>
+      <p>Choose a tier that fits your career stage or organization.</p>
+    </div>
+
+    <div style="margin-bottom: 1.5rem;">
+      <!-- Bug 1: Toggle changes /month to /year label but never updates price numbers -->
+      <button class="btn btn-outline" id="billingToggle">Switch to Annual Billing</button>
+    </div>
+
+    <section class="grid-3" style="margin-bottom: 2.5rem;">
+      <div class="card">
+        <span class="badge">Student</span>
+        <h3><span class="plan-price">$15</span> <small class="plan-period" style="color: var(--text-muted); font-weight: 400;">/ month</small></h3>
+        <p style="color: var(--text-muted); margin-top: 0.75rem;">Access to workshops, mentorship matching, and digital handbook library.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Professional</span>
+        <h3><span class="plan-price">$45</span> <small class="plan-period" style="color: var(--text-muted); font-weight: 400;">/ month</small></h3>
+        <p style="color: var(--text-muted); margin-top: 0.75rem;">Full voting rights, committee eligibility, and free admission to the Annual Summit.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Organization</span>
+        <h3><span class="plan-price">$120</span> <small class="plan-period" style="color: var(--text-muted); font-weight: 400;">/ month</small></h3>
+        <p style="color: var(--text-muted); margin-top: 0.75rem;">Up to 10 team seats, job board postings, and partner showcase recognition.</p>
+      </div>
+    </section>
+
+    <section class="card" style="max-width: 560px;">
+      <h3 style="margin-bottom: 1rem;">Apply for Membership</h3>
+      <form id="membershipForm">
+        <div class="form-group">
+          <label for="memberName">Full Name</label>
+          <input type="text" id="memberName" class="form-control" required />
+        </div>
+        <div class="form-group">
+          <label for="memberTier">Select Plan</label>
+          <select id="memberTier" class="form-control">
+            <option value="student">Student</option>
+            <option value="professional">Professional</option>
+            <option value="organization">Organization</option>
+          </select>
+        </div>
+        <!-- Bug 2: Checking this box never enables #registerSubmitBtn due to .value === true bug -->
+        <div class="form-group" style="display: flex; align-items: center; gap: 0.5rem;">
+          <input type="checkbox" id="termsCheckbox" />
+          <label for="termsCheckbox" style="margin: 0; font-weight: 400;">I agree to the Association Code of Conduct</label>
+        </div>
+        <button type="submit" id="registerSubmitBtn" class="btn btn-primary" disabled>Submit Application</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 CivicPulse Association. All rights reserved.
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

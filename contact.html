@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicPulse Association | Contact</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-badge">CP</span> CivicPulse</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Contact Us</h1>
+      <p>Have a question about membership, chapters, or sponsorships? Reach out below.</p>
+    </div>
+
+    <section class="grid-2">
+      <div class="card">
+        <h3 style="margin-bottom: 1rem;">Send an Inquiry</h3>
+        <!-- Bug 1: Validation message says 20 chars when check is 10, and form.reset() runs before reading name -->
+        <!-- Bug 2: .contact-form removes :focus outline and submit button has cursor: default -->
+        <form id="contactForm" class="contact-form">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="4" class="form-control" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary contact-submit-btn">Send Message</button>
+          <div id="contactFeedback" class="alert"></div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom: 0.75rem;">Headquarters</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">
+          420 Civic Center Plaza, Suite 300<br />
+          Metro City, MC 10012
+        </p>
+        <p style="color: var(--text-muted); margin-bottom: 0.5rem;">
+          <strong>Office Hours:</strong> Mon &ndash; Fri, 9:00 AM &ndash; 5:00 PM
+        </p>
+        <p style="color: var(--text-muted);">
+          <strong>Phone:</strong> (555) 234-8910
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 CivicPulse Association. All rights reserved.
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

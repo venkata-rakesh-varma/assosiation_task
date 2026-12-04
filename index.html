@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicPulse Association | Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-badge">CP</span> CivicPulse</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Connecting Civic &amp; Tech Leaders</h1>
+      <p>CivicPulse Association empowers professionals, educators, and community organizers through collaborative workshops, policy roundtables, and open resources.</p>
+      <div class="hero-actions">
+        <a href="membership.html" class="btn btn-primary">Join Association</a>
+        <!-- Bug 1: Low-contrast white text on light gray background -->
+        <a href="about.html" class="btn btn-secondary-broken">Learn More</a>
+      </div>
+    </section>
+
+    <section class="stats-row">
+      <div class="stat-box">
+        <div class="number">540+</div>
+        <div class="label">Active Members</div>
+      </div>
+      <div class="stat-box">
+        <div class="number">38</div>
+        <div class="label">Annual Workshops</div>
+      </div>
+      <div class="stat-box">
+        <div class="number">12</div>
+        <div class="label">Regional Chapters</div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card">
+        <h3>Upcoming Highlights</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">Explore our upcoming Leadership Summit, Accessibility Workshop, and monthly member mixers.</p>
+        <a href="events.html" class="btn btn-outline">View All Events</a>
+      </div>
+
+      <div class="card">
+        <h3>Subscribe to Our Newsletter</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">Get monthly digests on community grants, policy updates, and member spotlights.</p>
+        <!-- Bug 2: Inverted email validation in main.js -->
+        <form id="newsletterForm">
+          <div class="form-group">
+            <label for="newsletterEmail">Email Address</label>
+            <input type="text" id="newsletterEmail" class="form-control" placeholder="you@example.org" required />
+          </div>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+          <div id="newsletterFeedback" class="alert"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 CivicPulse Association. All rights reserved.
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

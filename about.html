@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicPulse Association | About</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-badge">CP</span> CivicPulse</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>About CivicPulse</h1>
+      <p>Our mission, leadership team, and organizational milestones since 2019.</p>
+    </div>
+
+    <h2 style="margin-bottom: 1rem;">Board of Directors</h2>
+    <!-- Bug 1: .board-card has fixed height 190px + overflow: hidden, clipping longer bios -->
+    <section class="grid-3" style="margin-bottom: 2.5rem;">
+      <div class="card board-card">
+        <span class="badge">Board Chair</span>
+        <h3>Elena Rostova</h3>
+        <p style="color: var(--text-muted);">
+          Elena has spent 15 years leading municipal innovation labs and open-data coalitions across the region. She oversees strategic partnerships, annual governance reviews, and cross-chapter mentorship initiatives for emerging civic leaders.
+        </p>
+      </div>
+      <div class="card board-card">
+        <span class="badge">Treasurer</span>
+        <h3>Marcus Vance</h3>
+        <p style="color: var(--text-muted);">
+          A certified public accountant specializing in nonprofit sustainability, Marcus manages our annual operating budget, community micro-grant disbursements, and quarterly financial transparency audits for all twelve regional chapters.
+        </p>
+      </div>
+      <div class="card board-card">
+        <span class="badge">Program Director</span>
+        <h3>Priya Nair</h3>
+        <p style="color: var(--text-muted);">
+          Priya designs our technical workshops, accessibility clinics, and annual leadership summit. Prior to joining CivicPulse, she directed community engineering programs and published curriculum guides for local nonprofits.
+        </p>
+      </div>
+    </section>
+
+    <h2 style="margin-bottom: 1rem;">Frequently Asked Questions</h2>
+    <!-- Bug 2: Accordion items can be opened but never closed (classList.add instead of toggle) -->
+    <section>
+      <div class="accordion-item">
+        <button class="accordion-header">How is CivicPulse funded? <span>+</span></button>
+        <div class="accordion-body">
+          <p>CivicPulse is funded through annual member dues, institutional sponsorships, and civic innovation grants.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header">Can non-members attend workshops? <span>+</span></button>
+        <div class="accordion-body">
+          <p>Yes! Most workshops are open to the public for a nominal guest fee, while members attend free of charge.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-header">How do I start a local chapter? <span>+</span></button>
+        <div class="accordion-body">
+          <p>Reach out via our Contact page with at least five founding members in your municipality to begin the charter process.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 CivicPulse Association. All rights reserved.
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

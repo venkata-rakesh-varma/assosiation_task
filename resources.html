@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CivicPulse Association | Resources</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><span class="brand-badge">CP</span> CivicPulse</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="directory.html">Directory</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="resources.html" class="active">Resources</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Resources &amp; Templates</h1>
+      <p>Download member playbooks, governance templates, and policy briefs.</p>
+    </div>
+
+    <div style="margin-bottom: 1.5rem;">
+      <!-- Bug 1: Type mismatch (Number vs String) causes bookmarked filter to always hide all cards -->
+      <button class="btn btn-outline" id="bookmarkFilterBtn">Show Bookmarked Only</button>
+    </div>
+
+    <!-- Bug 2: .resources-grid-fixed forces 3 columns on all viewports, squishing mobile layouts -->
+    <section class="resources-grid-fixed" id="resourcesGrid">
+      <div class="card resource-card" data-id="1">
+        <span class="badge">PDF Guide</span>
+        <h3>2026 Governance Handbook</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">Bylaws, voting procedures, and chapter charter guidelines.</p>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <a href="#" class="btn btn-primary">Download</a>
+          <button class="btn btn-outline bookmark-btn" data-id="1">Bookmark</button>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-id="2">
+        <span class="badge">Template</span>
+        <h3>Community Grant Proposal</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">Editable budget and milestone template for regional funding.</p>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <a href="#" class="btn btn-primary">Download</a>
+          <button class="btn btn-outline bookmark-btn" data-id="2">Bookmark</button>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-id="3">
+        <span class="badge">Checklist</span>
+        <h3>Event Accessibility Audit</h3>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">Step-by-step venue and digital accessibility checklist.</p>
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <a href="#" class="btn btn-primary">Download</a>
+          <button class="btn btn-outline bookmark-btn" data-id="3">Bookmark</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 CivicPulse Association. All rights reserved.
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
